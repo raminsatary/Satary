@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:41:06.070683+00:00",
+  "generatedAt": "2026-12-08T20:24:16.231860+00:00",
   "sources": [
     {
       "name": "Federal Reserve",
@@ -29,10 +29,17 @@
   "items": [
     {
       "source": "BBC Business",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-08T01:09:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T18:58:15+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The ser",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "publishedAt": "2026-12-08T13:30:00+00:00"
     },
     {
       "source": "BEA",
@@ -89,13 +96,6 @@
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "publishedAt": "2026-11-12T17:45:00+00:00"
-    },
-    {
-      "source": "BEA",
-      "title": "U.S. International Trade in Goods and Services, September 2026",
-      "summary": "The U.S. goods and services trade deficit decreased in September 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit decreased from $105.7 billion in August (revised) to $105.0 billion in September, as exports increased more than imports. The goods deficit decreased $0.7 billion in September to $135.9 billion. The s",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-      "publishedAt": "2026-11-04T13:30:00+00:00"
     },
     {
       "source": "Federal Reserve",
