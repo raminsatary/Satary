@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:42:20.736418+00:00",
+  "generatedAt": "2026-12-09T20:54:13.653322+00:00",
   "sources": [
     {
       "name": "Federal Reserve",
@@ -29,10 +29,24 @@
   "items": [
     {
       "source": "BBC Business",
-      "title": "Millions of people will get a \u00a310 Christmas bonus - who gets it and when?",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
       "summary": "",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T00:00:11+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T19:05:08+00:00"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "source": "Federal Reserve",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
     },
     {
       "source": "BEA",
@@ -103,20 +117,6 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "publishedAt": "2026-10-28T18:00:00+00:00"
-    },
-    {
-      "source": "Federal Reserve",
-      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-      "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-      "publishedAt": "2026-10-13T18:00:00+00:00"
-    },
-    {
-      "source": "Federal Reserve",
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "publishedAt": "2026-10-07T18:00:00+00:00"
     }
   ]
 }
