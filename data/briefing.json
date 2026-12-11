@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:33:56.623050+00:00",
+  "generatedAt": "2026-12-11T03:24:40.828505+00:00",
   "sources": [
     {
       "name": "Federal Reserve",
@@ -29,10 +29,17 @@
   "items": [
     {
       "source": "BBC Business",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "summary": "",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-10T03:59:52+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:00:21+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to \u20130.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the D",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "publishedAt": "2026-12-10T13:30:00+00:00"
     },
     {
       "source": "Federal Reserve",
@@ -96,13 +103,6 @@
       "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
       "publishedAt": "2026-11-18T19:00:00+00:00"
-    },
-    {
-      "source": "BEA",
-      "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
-      "summary": "The value added of the outdoor recreation economy accounted for 2.3 percent ($704.2 billion) of current-dollar gross domestic product (GDP) for the nation in 2025. Across states and the District of Columbia, value added for outdoor recreation as a share of state GDP ranged from 6.1 percent in Hawaii to 1.0 percent in the District of Columbia.",
-      "url": "https://www.bea.gov/news/2026/outdoor-recreation-economic-statistics-us-and-states-2025",
-      "publishedAt": "2026-11-18T15:00:00+00:00"
     },
     {
       "source": "Federal Reserve",
