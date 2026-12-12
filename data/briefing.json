@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:50:36.930256+00:00",
+  "generatedAt": "2026-12-12T11:03:54.623796+00:00",
   "sources": [
     {
       "name": "Federal Reserve",
@@ -16,8 +16,8 @@
     {
       "name": "BEA",
       "url": "https://www.bea.gov/news",
-      "status": "unavailable",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "BBC Business",
@@ -29,10 +29,17 @@
   "items": [
     {
       "source": "BBC Business",
-      "title": "UK economy stalls in October but overall growth robust",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "summary": "",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-11T10:07:51+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-12T07:37:42+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to \u20130.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent in 2025. Real personal income increased in 47 states and the D",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "publishedAt": "2026-12-10T13:30:00+00:00"
     },
     {
       "source": "Federal Reserve",
@@ -49,11 +56,46 @@
       "publishedAt": "2026-12-09T19:00:00+00:00"
     },
     {
+      "source": "BEA",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "summary": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports. The goods deficit increased $14.6 billion in October to $150.3 billion. The ser",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "publishedAt": "2026-12-08T13:30:00+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "GDP by County and Personal Income by County, 2025",
+      "summary": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS. Personal income, in current dollars, increased in 3,087 counties, and decreased in 28 counties i",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "publishedAt": "2026-12-02T13:30:00+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent. The contributors to the increase in real GDP in the third quarter were in",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "publishedAt": "2026-11-25T13:30:00+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "Personal Income and Outlays, October 2026",
+      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)\u2013personal income less personal current taxes\u2013increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 ",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "publishedAt": "2026-11-25T13:30:00+00:00"
+    },
+    {
       "source": "Federal Reserve",
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "publishedAt": "2026-11-24T19:00:00+00:00"
+    },
+    {
+      "source": "BEA",
+      "title": "Activities of U.S. Multinational Enterprises, 2024",
+      "summary": "Worldwide employment by U.S. multinational enterprises increased 0.9 percent to 44.2 million workers in 2024 (preliminary) from 43.8 million workers in 2023 (revised), according to statistics released today by the U.S. Bureau of Economic Analysis on the operations and finances of U.S. parent companies and their majority-owned foreign affiliates.",
+      "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+      "publishedAt": "2026-11-20T13:30:00+00:00"
     },
     {
       "source": "Federal Reserve",
