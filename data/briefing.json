@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:06:21.482015+00:00",
+  "generatedAt": "2026-12-30T21:21:18.332285+00:00",
   "sources": [
     {
       "name": "Federal Reserve",
@@ -28,11 +28,18 @@
   ],
   "items": [
     {
+      "source": "Federal Reserve",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "publishedAt": "2026-12-30T19:00:00+00:00"
+    },
+    {
       "source": "BBC Business",
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "summary": "",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T14:53:49+00:00"
+      "publishedAt": "2026-12-30T16:27:31+00:00"
     },
     {
       "source": "BEA",
@@ -110,13 +117,6 @@
       "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "publishedAt": "2026-11-12T17:45:00+00:00"
-    },
-    {
-      "source": "Federal Reserve",
-      "title": "Federal Reserve issues FOMC statement",
-      "summary": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "publishedAt": "2026-10-28T18:00:00+00:00"
     }
   ]
 }
